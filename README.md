@@ -2,6 +2,8 @@
 
 Editor de PDF que roda inteiro no navegador. Edita e mescla arquivos sem login, sem servidor e sem enviar nada para fora do seu aparelho.
 
+**Acesse:** <https://ruansampaio-code.github.io/paper-pdf/>
+
 ![Página inicial do PaperPDF](docs/inicio.png)
 
 ## O que faz

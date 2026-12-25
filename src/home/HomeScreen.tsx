@@ -65,6 +65,17 @@ export function HomeScreen() {
           illustration={<MergeIllustration />}
         />
       </div>
+      <footer className="mt-10 text-sm text-muted sm:mt-14">
+        Software livre sob a licença AGPL-3.0.{" "}
+        <a
+          href="https://github.com/RuanSampaio-code/paper-pdf"
+          target="_blank"
+          rel="noreferrer"
+          className="font-medium text-action underline underline-offset-4"
+        >
+          Ver código-fonte
+        </a>
+      </footer>
     </main>
   );
 }
