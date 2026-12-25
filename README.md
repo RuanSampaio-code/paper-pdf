@@ -78,6 +78,8 @@ e2e/        testes no navegador
 - O texto escrito usa uma única fonte (Helvetica), sem emojis.
 - Páginas digitalizadas não têm texto selecionável; nelas, use as ferramentas de área.
 
-## Licença das dependências
+## Licença
 
-O MuPDF.js é distribuído sob a [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html), que traz obrigações para quem publica ou distribui um app que o usa.
+Copyright (C) 2026 RuanSampaio-code
+
+Distribuído sob a [GNU AGPL-3.0 ou posterior](LICENSE), a mesma licença do MuPDF.js. Você pode usar, modificar e distribuir o código. Quem distribuir uma versão, ou oferecer uma versão modificada pela internet, precisa disponibilizar o código-fonte dela sob a mesma licença.
