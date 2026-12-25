@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@fontsource-variable/hanken-grotesk";
+
+/* O tema é escolha da pessoa, não do sistema: light-dark() segue o color-scheme. */
+:root {
+  color-scheme: light;
+  --canvas: light-dark(#f2f4f3, #151918);
+  --surface: light-dark(#ffffff, #1f2523);
+  --line: light-dark(#d5dbd8, #37403d);
+  --ink: light-dark(#18211e, #e8eeeb);
+  --muted: light-dark(#56635e, #a0ada8);
+  --action: light-dark(#0b6b50, #58c9a1);
+  --on-action: light-dark(#ffffff, #08261c);
+  --danger: light-dark(#b3261e, #ff9a90);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-action: var(--action);
+  --color-on-action: var(--on-action);
+  --color-danger: var(--danger);
+  --font-sans: "Hanken Grotesk Variable", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--action);
+  outline-offset: 2px;
+}
